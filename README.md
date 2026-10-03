@@ -10,68 +10,6 @@ Currently, I'm a **Full-Stack Engineer at LeadSage Africa**, where I collaborate
 
 [Check out my website](https://portfolio-me-mu-olive.vercel.app/)
 
----
-
-
-# 🛠 Tech Stack
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwind-css)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge)
-
-## Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
-
-## Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
----
-
-# 🌟 Featured Projects
-
-## 🤖 Analytica
-
-An AI-powered learning platform that transforms aspiring data analysts into industry-ready professionals through realistic projects using real-world datasets.
-
----
-
-# 💼 Experience
-
-## Full-Stack Engineer
-**LeadSage Africa**
-
-Building scalable PropTech products with Next.js, React, TypeScript, Prisma, Tailwind CSS, and modern engineering practices.
-
----
-
-## Front-End Engineer
-**Echo**
-
-Developed production-ready interfaces, reusable component systems, and scalable frontend features for a social impact platform.
-
----
-
-
-# 📈 GitHub Stats
-
-<!-- GitHub Readme Stats -->
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark" />
-</p>
-
----
 
 # 🤝 Let's Connect
 
