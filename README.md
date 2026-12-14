@@ -17,7 +17,7 @@ Full-stack engineer in Lagos, Nigeria. I build travel, PropTech and AI products 
 | [Analytica](https://github.com/obasantomi/Analytica-app) | AI-generated analytics projects on real World Bank data, with an AI mentor and graded feedback | Next.js, Prisma, PostgreSQL, Gemini |
 | [HSL Hub](https://obasantomime.vercel.app/work/hsl-hub) | The community platform for Hebron Startup Lab's founders and talents (private repo, case study) | React, Express, PostgreSQL, Firebase Auth |
 | [SageAI](https://obasantomime.vercel.app/work/leadsage) | WhatsApp AI assistant for a PropTech platform (private repo, case study) | NestJS, Gemini, Redis, BullMQ |
-| [Tramango booking flow](https://github.com/obasantomi/Tranmango-assessment) | Full-stack travel package booking with live slot availability | Next.js, RTK Query, Express, MongoDB |
+| [Tramango booking flow](https://github.com/obasantomi/tramango-booking-flow) | Full-stack travel package booking with live slot availability | Next.js, RTK Query, Express, MongoDB |
 | [Portfolio](https://github.com/obasantomi/portfolio.me) | My portfolio and case studies | Next.js 16, React 19, Tailwind CSS 4 |
 
 ### Stack
